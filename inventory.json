@@ -47,16 +47,16 @@
         "price": "Rs. 1,199.00",
         "image": "https://kollectibles.in/cdn/shop/files/MGT01303-front.jpg?v=1795177446&width=533"
     },
-    "honda-nsx-tamiya-x-kaido-house-avante-v1-1-64-scale-model-car-kaido-house-x-mini-gt": {
-        "title": "Honda NSX Tamiya x Kaido House Avante V1 1:64 scale model car - Kaido House x Mini GT",
-        "handle": "honda-nsx-tamiya-x-kaido-house-avante-v1-1-64-scale-model-car-kaido-house-x-mini-gt",
-        "price": "Rs. 2,099.00",
-        "image": "https://kollectibles.in/cdn/shop/files/kaido-house-mini-gt-honda-nsx-tamiya-avante-v1-front.jpg?v=1794566903&width=533"
-    },
     "mercedes-amg-g-63-dark-blue-metallic-1-64-scale-model-car-mini-gt": {
         "title": "Mercedes-AMG G 63 Dark Blue Metallic 1:64 scale model car - Mini GT",
         "handle": "mercedes-amg-g-63-dark-blue-metallic-1-64-scale-model-car-mini-gt",
         "price": "Rs. 1,399.00",
         "image": "https://kollectibles.in/cdn/shop/files/mini-gt-mercedes-amg-g63-dark-blue-metallic-front.jpg?v=1794566378&width=533"
+    },
+    "mclaren-f1-gtr-1995-presentation-1-64-scale-model-car-mini-gt": {
+        "title": "McLaren F1 GTR 1995 Presentation 1:64 scale model car - Mini GT",
+        "handle": "mclaren-f1-gtr-1995-presentation-1-64-scale-model-car-mini-gt",
+        "price": "Rs. 1,249.00",
+        "image": "https://kollectibles.in/cdn/shop/files/mini-gt-mclaren-f1-gtr-1995-presentation-front.jpg?v=1794566377&width=533"
     }
 }
