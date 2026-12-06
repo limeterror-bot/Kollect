@@ -41,12 +41,6 @@
         "price": "Rs. 2,099.00",
         "image": "https://kollectibles.in/cdn/shop/files/kaido-house-toyota-ae86-sprinter-trueno-kaido-racing-dev-v1-product-sheet.jpg?v=1795524035&width=533"
     },
-    "land-rover-defender-90-1985-camel-trophy-borneo-team-japan-1-64-scale-model-car-mini-gt": {
-        "title": "Land Rover Defender 90 1985 Camel Trophy Borneo Team Japan 1:64 scale model car - Mini GT",
-        "handle": "land-rover-defender-90-1985-camel-trophy-borneo-team-japan-1-64-scale-model-car-mini-gt",
-        "price": "Rs. 1,399.00",
-        "image": "https://kollectibles.in/cdn/shop/files/mini-gt-land-rover-defender-90-camel-trophy-borneo-team-japan-front.jpg?v=1795524034&width=533"
-    },
     "ford-mustang-gt3-65-ford-multimatic-motorsports-2025-imsa-daytona-24-hrs-winner-1-64-scale-model-car-mini-gt": {
         "title": "Ford Mustang GT3 #65 Ford Multimatic Motorsports 2025 IMSA Daytona 24 Hrs Winner 1:64 scale model car - Mini GT",
         "handle": "ford-mustang-gt3-65-ford-multimatic-motorsports-2025-imsa-daytona-24-hrs-winner-1-64-scale-model-car-mini-gt",
@@ -58,5 +52,11 @@
         "handle": "nissan-skyline-gt-r-r32-lbwk-kaido-works-amoculture-1-64-scale-model-car-mini-gt",
         "price": "Rs. 1,399.00",
         "image": "https://kollectibles.in/cdn/shop/files/mini-gt-nissan-skyline-gt-r-r32-lbwk-kaido-works-amoculture-front.jpg?v=1795523959&width=533"
+    },
+    "volkswagen-t1-street-battle-spec-v1-1-64-scale-model-car-kaido-house-x-mini-gt": {
+        "title": "Volkswagen T1 Street Battle Spec V1 1:64 scale model car - Kaido House x Mini GT",
+        "handle": "volkswagen-t1-street-battle-spec-v1-1-64-scale-model-car-kaido-house-x-mini-gt",
+        "price": "Rs. 2,099.00",
+        "image": "https://kollectibles.in/cdn/shop/files/KHMG292-product-sheet.jpg?v=1795179144&width=533"
     }
 }
